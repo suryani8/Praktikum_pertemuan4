@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TulpeMall</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-red-400 text-gray-800 font-sans">
+
+<!--Header-->
+  <header>
+    <nav>
+      <nav class="flex flex-col lg:flex-row gap-2 justify-between px-2">
+       <a href="" class="text-rose-800 text-2xl font-bold">TupelMall</a>
+       <div class="flex flex-row items-center gap-5 mt-5 sm:justify-end sm:mt-3 sm:ps-5">
+                <a class="font-medium text-slate-500 hover:text-slate-500 focus:outline-hidden focus:text-slate-500"
+                    href="/">Beranda</a>
+                <a class="font-medium text-slate-500 hover:text-slate-500 focus:outline-hidden focus:text-slate-500"
+                    href="product.html">Produk</a>
+                <a class="font-medium text-slate-500 hover:text-slate-500 focus:outline-hidden focus:text-slate-500"
+                    href="review.html">Ulasan</a>
+        </div>
+      </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="my-6 bg-red-400 text-slate">
+    <div
+        class="flex flex-col items-start lg:flex-row lg:justify-between lg:items-center px-4 py-8 mx-auto max-w-screen-xl">
+        <div class="space-y-2">
+              <h1 class="text-6xl lg:text-5xl font-semibold text-emerald-50 ">Selamat datang di <span
+                        class="text-green-100 font-bold">TulpeMall</span></h1>
+            </h1>
+            <p class="text-lg text-rose-100 dark:text-lime">Temukan aroma yang mencerminkan kepribadianmu</p>
+            <button class="bg-violet-500 text-lime p-3 rounded-xl animate-bounce px-3 hover:bg-gray-100 text-cyan"> Lihat
+        selengkapnya</button>
+
+        <img src="https://metadata-static.plex.tv/7/gracenote/77dcdcd3a5faa2d8b6c0317662edf255.jpg" alt="" srcset=""
+      class="rounded-xl w-100 h-100 object-cover animate-pulse">
+    </header>
+
+
+    <!-- Daftar Produk -->
+    <section class="max-w-6xl mx-auto py-12 px-6">
+        <h2 class="text-2xl font-semibold text-cyan-800 mb-6 text-center">Daftar Produk</h2>
+
+        <!-- Produk -->
+        <section class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 px-6 pb-12">
+
+            <!-- Produk 1 -->
+            <div
+                class="flex flex-col gap-3 p-6 sm:flex-row sm:items-center sm:gap-6 sm:py-6 bg-white rounded-xl border border-gray-200 hover:shadow-lg hover:border-cyan-500 transition">
+                <img class="mx-auto block h-36 w-36 rounded-xl sm:mx-0 sm:shrink-0 object-cover"
+                    src="assets/image/parfum1.jpg" alt="Blossom Essence" />
+                <div class="space-y-2 text-center sm:text-left flex-1">
+                    <p class="text-2xl font-bold text-cyan-800">Blossom Essence</p>
+                    <p class="text-gray-700 leading-relaxed">Wewangian lembut dengan aroma bunga mawar dan lily yang
+                        menenangkan.</p>
+                    <p class="text-cyan-700 font-semibold text-lg">Rp 350.000</p>
+                    <button
+                        class="mt-3 w-full sm:w-auto border border-cyan-700 text-cyan-700 hover:border-transparent hover:bg-cyan-700 hover:text-white active:bg-cyan-800 rounded-lg px-5 py-2 font-semibold transition">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produk 2 -->
+            <div
+                class="flex flex-col gap-3 p-6 sm:flex-row sm:items-center sm:gap-6 sm:py-6 bg-white rounded-xl border border-gray-200 hover:shadow-lg hover:border-cyan-400 transition">
+                <img class="mx-auto block h-36 w-36 rounded-xl sm:mx-0 sm:shrink-0 object-cover"
+                    src="assets/image/Parfum2.jpg" alt="Ocean Whisper" />
+                <div class="space-y-2 text-center sm:text-left flex-1">
+                    <p class="text-2xl font-bold text-cyan-800">Ocean Spirit</p>
+                    <p class="text-gray-700 leading-relaxed">Aroma laut segar dengan nuansa citrus, ideal untuk suasana
+                        aktif.</p>
+                    <p class="text-cyan-700 font-semibold text-lg">Rp 420.000</p>
+                    <button
+                        class="mt-3 w-full sm:w-auto border border-cyan-700 text-cyan-700 hover:border-transparent hover:bg-cyan-700 hover:text-white active:bg-cyan-800 rounded-lg px-5 py-2 font-semibold transition">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produk 3 -->
+            <div
+                class="flex flex-col gap-3 p-6 sm:flex-row sm:items-center sm:gap-6 sm:py-6 bg-white rounded-xl border border-gray-200 hover:shadow-lg hover:border-cyan-400 transition">
+                <img class="mx-auto block h-36 w-36 rounded-xl sm:mx-0 sm:shrink-0 object-cover"
+                    src="assets/image/Parfum3.jpg" alt="Midnight Amber" />
+                <div class="space-y-2 text-center sm:text-left flex-1">
+                    <p class="text-2xl font-bold text-cyan-800">Midnight Amber</p>
+                    <p class="text-gray-700 leading-relaxed">Perpaduan amber dan vanila yang hangat dan elegan, cocok
+                        digunakan di malam hari.</p>
+                    <p class="text-cyan-700 font-semibold text-lg">Rp 399.000</p>
+                    <button
+                        class="mt-3 w-full sm:w-auto border border-cyan-700 text-cyan-700 hover:border-transparent hover:bg-cyan-700 hover:text-white active:bg-cyan-800 rounded-lg px-5 py-2 font-semibold transition">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produk 4 -->
+            <div
+                class="flex flex-col gap-3 p-6 sm:flex-row sm:items-center sm:gap-6 sm:py-6 bg-white rounded-xl border border-gray-200 hover:shadow-lg hover:border-cyan-400 transition">
+                <img class="mx-auto block h-36 w-36 rounded-xl sm:mx-0 sm:shrink-0 object-cover"
+                    src="assets/image/Parfum4.webp" alt="Velvet Musk" />
+                <div class="space-y-2 text-center sm:text-left flex-1">
+                    <p class="text-2xl font-bold text-cyan-800">Classic Oud</p>
+                    <p class="text-gray-700 leading-relaxed">Aroma kayu oud oriental yang kuat dan mewah, menambah
+                        percaya diri.</p>
+                    <p class="text-cyan-700 font-semibold text-lg">Rp 499.000</p>
+                    <button
+                        class="mt-3 w-full sm:w-auto border border-cyan-700 text-cyan-700 hover:border-transparent hover:bg-cyan-700 hover:text-white active:bg-cyan-800 rounded-lg px-5 py-2 font-semibold transition">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produk 5 -->
+            <div
+                class="flex flex-col gap-3 p-6 sm:flex-row sm:items-center sm:gap-6 sm:py-6 bg-white rounded-xl border border-gray-200 hover:shadow-lg hover:border-cyan-400 transition">
+                <img class="mx-auto block h-36 w-36 rounded-xl sm:mx-0 sm:shrink-0 object-cover"
+                    src="assets/image/Parfum5.jpg" alt="Velvet Musk">
+                <div class="space-y-2 text-center sm:text-left flex-1">
+                    <p class="text-2xl font-bold text-cyan-800">Vanilla Dream</p>
+                    <p class="text-gray-700 leading-relaxed">Wangi manis vanila dan karamel yang menenangkan dan tahan
+                        lama.</p>
+                    <p class="text-cyan-700 font-semibold text-lg">Rp 369.000</p>
+                    <button
+                        class="mt-3 w-full sm:w-auto border border-cyan-700 text-cyan-700 hover:border-transparent hover:bg-cyan-700 hover:text-white active:bg-cyan-800 rounded-lg px-5 py-2 font-semibold transition">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produk 6 -->
+            <div
+                class="flex flex-col gap-3 p-6 sm:flex-row sm:items-center sm:gap-6 sm:py-6 bg-white rounded-xl border border-gray-200 hover:shadow-lg hover:border-cyan-400 transition">
+                <img class="mx-auto block h-36 w-36 rounded-xl sm:mx-0 sm:shrink-0 object-cover"
+                    src="assets/image/Parfum6.png" alt="Velvet Musk">
+                <div class="space-y-2 text-center sm:text-left flex-1">
+                    <p class="text-2xl font-bold text-cyan-800">Citrus Fresh</p>
+                    <p class="text-gray-700 leading-relaxed">Aroma jeruk segar dengan sedikit sentuhan mint, memberi
+                        energi baru.</p>
+                    <p class="text-cyan-700 font-semibold text-lg">Rp 310.000</p>
+                    <button
+                        class="mt-3 w-full sm:w-auto border border-cyan-700 text-cyan-700 hover:border-transparent hover:bg-cyan-700 hover:text-white active:bg-cyan-800 rounded-lg px-5 py-2 font-semibold transition">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produk 7 -->
+            <div
+                class="flex flex-col gap-3 p-6 sm:flex-row sm:items-center sm:gap-6 sm:py-6 bg-white rounded-xl border border-gray-200 hover:shadow-lg hover:border-cyan-400 transition">
+                <img class="mx-auto block h-36 w-36 rounded-xl sm:mx-0 sm:shrink-0 object-cover"
+                    src="assets/image/Parfum7.png" alt="Velvet Musk">
+                <div class="space-y-2 text-center sm:text-left flex-1">
+                    <p class="text-2xl font-bold text-cyan-800">Rose Velvet</p>
+                    <p class="text-gray-700 leading-relaxed">Keharuman mawar lembut berpadu musk yang anggun dan
+                        romantis.</p>
+                    <p class="text-cyan-700 font-semibold text-lg">Rp 430.000</p>
+                    <button
+                        class="mt-3 w-full sm:w-auto border border-cyan-700 text-cyan-700 hover:border-transparent hover:bg-cyan-700 hover:text-white active:bg-cyan-800 rounded-lg px-5 py-2 font-semibold transition">
+                        Buy Now
+                    </button>
+                </div>
+
+        </section>
+
+        <!-- Ulasan Pelanggan -->
+        <section class="bg-white py-12 border-t border-gray-200">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold text-cyan-800 mb-8">Ulasan Pelanggan</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- Ulasan 1 -->
+                    <div
+                        class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-cyan-400 hover:-translate-y-1 transition duration-300 ease-in-out cursor-pointer">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoVJ0V7y8aTWmaj-Lu0R-54VEOxF4NnmR7MA&s"
+                                alt="Ayu Rahma" class="w-16 h-16 rounded-full object-cover">
+                            <h3 class="text-lg font-semibold text-gray-800">Ayu Rahma</h3>
+                        </div>
+                        <p class="text-gray-600">Produk sangat bagus dan sesuai dengan deskripsi. Pengiriman cepat, saya
+                            sangat puas
+                            dengan pelayanannya.</p>
+                    </div>
+
+                    <!-- Ulasan 2 -->
+                    <div
+                        class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-cyan-400 hover:-translate-y-1 transition duration-300 ease-in-out cursor-pointer">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQynaXGn603Y25aFSB_iKAR3vUiDGvwe2eoqA&s"
+                                alt="Dewi Kusuma" class="w-16 h-16 rounded-full object-cover">
+                            <h3 class="text-lg font-semibold text-gray-800">Dewi Kusuma</h3>
+                        </div>
+                        <p class="text-gray-600">Kualitas produknya sangat baik dan aromanya tahan lama. Saya pasti akan
+                            beli lagi di
+                            sini.</p>
+                    </div>
+
+                    <!-- Ulasan 3 -->
+                    <div
+                        class="bg-white border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-cyan-400 hover:-translate-y-1 transition duration-300 ease-in-out cursor-pointer">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW7jXgmkI94tr-ifXJyd23jqwgKEyNygRDJCFCQcdugaCY4mnzvg_e68ps96eEMXcclCY&usqp=CAU"
+                                alt="Dimas Arya" class="w-16 h-16 rounded-full object-cover">
+                            <h3 class="text-lg font-semibold text-gray-800">Dimas Arya</h3>
+                        </div>
+                        <p class="text-gray-600">Aromanya elegan dan tahan lama, cocok banget buat dipakai ke acara
+                            formal.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+      <!--FOOTER-->
+      <footer class="bg-Rose-400 text-white py-6">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-4 px-5">
+          <!--blok 1-->
+          <div class="">
+            <h5 class="text-2xl font-bold">TupelMall</h5>
+            <p>Temukan aroma yang mencerminkan kepribadianmu</p>
+          </div>
+          <!--blok 2-->
+          <div class="">
+            <h6 class="text-2xl font-bold">Menu</h6>
+            <ul class="text-sm mt-3 space-y-3">
+              <li class="font-semibold"><a href="/index.html">Beranda</a></li>
+              <li class="font-semibold"><a href="/product.html">Produk</a></li>
+              <li class="font-semibold"><a href="/review.html">Ulasan</a></li>
+            </ul>
+          </div>
+          <!--blok 3-->
+          <div class="">
+            <h6 class="text-xl font-bold">Hubungi Kami</h6>
+            <ul>
+              <li>Nomor Handphone: 088000356122</li>
+              <li>Alamat: Jl. Nusa Indah II, Garut, Jawa Barat, Indonesia</li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+</body>
+
+</html>
+
+
+
